@@ -1,0 +1,141 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: 'poppins';
+}
+
+body{
+    width: 100vw;
+    height: 100vh;
+}
+
+.main{
+    height: 100%;
+    width: 100%;
+    /* background-color: #FFFBBD; */
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+
+.main h1 {
+    text-align: center;
+    line-height: 4rem;
+    font-size: 2.5rem;
+    font-weight: 900;
+    margin-top: 3rem;
+    margin-bottom: -1rem;
+}
+
+.container{
+    height: 70vh;
+    /* width: 30%; */
+    /* border: 2px solid red; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.game{
+    height: 60vh;
+    width: 60vh;
+    /* border: 2px dotted black; */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.box{
+    height: 16vmin;
+    width: 16vmin;
+    background-color:rgb(220, 220, 220)  ;
+    border-radius: 10px;
+    font-size: 9vmin;
+    text-align: center;
+    padding: .6rem  ;
+    cursor: pointer;
+    caret-color: transparent;
+}
+.box:hover{
+    background-color: #d8d8d8 ;
+}
+
+/* reset button css starts */
+
+#btn{
+ width: 7rem;
+ padding: .7rem;
+ border: none;
+ border-radius: 10px;
+ background-color: #1D242B;
+ cursor: pointer;
+ font-weight: 700;
+ font-size: 1.2rem;
+ color: white;
+ caret-color: transparent;
+}
+
+#btn:hover{
+    background-color: #2e363d;
+}
+
+/* reset button css ends */
+
+/* new Game button css starts */
+
+#new-btn{
+    width: 10rem;
+    padding: .5rem;
+    border: none;
+    border-radius: 10px;
+    background-color: #1D242B;
+    cursor: pointer;
+    font-weight: 700;
+    font-size: 1.2rem;
+    color: white;
+    margin-top: .5rem;
+    position: relative;
+    caret-color: transparent;
+}
+
+#new-btn:hover{
+    background-color: #2e363d;
+}
+
+/* new Game button css ends */
+
+/* winning message and message container css starts */
+
+#msg{
+    font-size: 1.5rem;
+    font-weight: 700;
+    /* color: #CA3C25; */
+    color: #1D242B;
+    text-align: center;
+    margin-top: 1.5rem;
+    position: relative;
+    font-size: 2rem;
+}
+
+.hide{
+    visibility: hidden;
+}
+
+.msg-container {
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    position: absolute;
+    top: 0;
+    caret-color: transparent;
+    background-color: rgba(255, 255, 255, 0.3);
+    backdrop-filter: blur(15px);
+}
